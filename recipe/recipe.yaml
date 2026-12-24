@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: intersphinx-registry
-  version: "0.2612.2"
+  version: "0.2612.24"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/intersphinx_registry-${{ version }}.tar.gz
-  sha256: a5c9efa3d82854e23b930d78d86a158b1ae87a2ee4729e575f8fbcb8af4865e4
+  sha256: aeb97268a544f43533155f653ad395995cdfcbee1d9ef28732109b44c21f57c2
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
